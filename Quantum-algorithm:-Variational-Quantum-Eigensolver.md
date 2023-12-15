@@ -19,7 +19,9 @@ The condition of a quantum system is depicted by a wavefunction that has complex
 $$
 H\ket{\psi_g} = E_g\ket{\psi_g} \qquad E_g = \frac{\bra{\psi_g}H\ket{\psi_g}}{\bra{\psi_g}\ket{\psi_g}}
 $$
+
 So, the anticipated value of the energy in any state other than the ground state is always greater than or equal to the energy of the ground state.
+
 $$
 E_g \leq \frac{\bra{\psi}H\ket{\psi}}{\bra{\psi}\ket{\psi}}
 $$
